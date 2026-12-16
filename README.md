@@ -1,6 +1,6 @@
 # Lynos Studio website
 
-This is a static website. `index.html` is the entry point expected by GitHub Pages; no build step or dependencies need to be installed.
+This is a static website. `index.html` is the entry point expected by GitHub Pages, and `favicon.png` is the Lynos tab icon. No build step or dependencies need to be installed.
 
 ## Publish with GitHub Pages
 
